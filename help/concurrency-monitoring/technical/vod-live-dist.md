@@ -4,11 +4,9 @@ description: 동시 모니터링에서 VOD 및 라이브 컨텐츠를 구분하�
 exl-id: 51ba686a-7c1f-4403-9e8e-cd247bf9e345
 source-git-commit: ed340643e807d786638d59f9bf07d73b7f909a72
 workflow-type: tm+mt
-source-wordcount: '221'
+source-wordcount: '226'
 ht-degree: 0%
-
 ---
-
 # 방법: 동시 모니터링에서 VOD 및 라이브 컨텐츠 구분 {#dist-vod-live}
 
 **Q:** 동시성 모니터링 서비스에서 재생 중인 콘텐츠 유형(라이브 콘텐츠와 Video on demand)을 구분할 수 있습니까?
